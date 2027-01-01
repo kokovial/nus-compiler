@@ -6,7 +6,7 @@ Jlite Compiler constructed in OCaml for CS4212 at the National University of Sin
 CS 4212 - Compiler Design 
 NUS Semester 1 2014/15
 Project 3
-By: Weston Vial, Antoine Creux, Virgile Quitin
+By: Ko Vial, Antoine Creux, Virgile Quitin
 
 
 ** Included:
